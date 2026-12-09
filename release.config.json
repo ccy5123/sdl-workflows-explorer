@@ -1,25 +1,25 @@
 {
-  "version": "1.2.0",
-  "doi": "10.5281/zenodo.24088968",
-  "record_id": "24088968",
-  "file_name": "sdl-workflows-1.2.0.zip",
-  "url": "https://zenodo.org/api/records/24088968/files/sdl-workflows-1.2.0.zip/content",
-  "sha256": "cb248b78cc2e8e0eff4d72885b8225cc65998c7f6d0ff53699c4f91ccd3b6dd4",
+  "version": "1.3.0",
+  "doi": "10.5281/zenodo.24702975",
+  "record_id": "24702975",
+  "file_name": "sdl-workflows-1.3.0.zip",
+  "url": "https://zenodo.org/api/records/24702975/files/sdl-workflows-1.3.0.zip/content",
+  "sha256": "7d71a516a8a0e6910db75a42aca4d7e78e9f7134e751a2799e5746c4c14699ff",
   "counts": {
-    "papers": 244,
-    "platforms": 289,
-    "modules": 1647,
-    "steps": 2678,
-    "connections": 1724,
-    "material_connections": 1098,
-    "candidates": 2540
+    "papers": 246,
+    "platforms": 294,
+    "modules": 1669,
+    "steps": 2712,
+    "connections": 1743,
+    "material_connections": 1107,
+    "candidates": 2979
   },
   "previous": {
-    "version": "1.1.0",
-    "doi": "10.5281/zenodo.23875743",
-    "record_id": "23875743",
-    "file_name": "sdl-workflows-1.1.0.zip",
-    "url": "https://zenodo.org/api/records/23875743/files/sdl-workflows-1.1.0.zip/content",
-    "sha256": "673b2dbb4c79ef4eb8f7af8c298d640c1cf4e393ab78359bbce0b4cff7c897f6"
+    "version": "1.2.0",
+    "doi": "10.5281/zenodo.24088968",
+    "record_id": "24088968",
+    "file_name": "sdl-workflows-1.2.0.zip",
+    "url": "https://zenodo.org/api/records/24088968/files/sdl-workflows-1.2.0.zip/content",
+    "sha256": "cb248b78cc2e8e0eff4d72885b8225cc65998c7f6d0ff53699c4f91ccd3b6dd4"
   }
 }
