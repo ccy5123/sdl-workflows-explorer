@@ -62,6 +62,9 @@ Chang2026/P1/M4,optical_microscopy_imaging,microscopy imaging (camera)
 Che2026/P1/M10,uv_vis_spectroscopy,INESA 721G Spectrophotometer
 Che2026/P1/M4,ph_measurement,LEICI PHSJ-3F pH Meter (with LEICI E-301-QC pH probe)
 Che2026/P1/M5,electrochemical_measurement,Chenhua CHI660F Electrochemical Workstation
+Chen2026a/P2/M5,optical_microscopy_imaging,fixed camera
+Chen2026a/P3/M6,optical_microscopy_imaging,imaging station
+Chen2026a/P4/M3,liquid_chromatography;mass_spectrometry,HPLC-MS
 Cherkasov2018/P1/M1,none,"HPLC pumps (Knauer P120, Knauer P4.1S) with Bronkhorst mass-flow controllers and back-pressure regulator"
 Cherkasov2018/P1/M3,gas_chromatography,online GC (Shimadzu GC-2010) with modified autosampler and Lab Solutions software
 Christensen2021/P1/M3,liquid_chromatography,Agilent 1100 HPLC with photodiode array detector and custom on-deck sampling valve
@@ -124,6 +127,7 @@ Fei2026/P1/M5,none,XRD sample preparer (rotary gripper with vibrational motor)
 Fei2026/P1/M7,none,Manual Kapton film sealing of XRD samples (glovebox)
 Fei2026/P1/M8,x_ray_diffraction,Benchtop X-ray diffractometer (Malvern Panalytical Aeris Mineral Edition)
 Fei2026/P1/M9,electrochemical_measurement,"Electrochemical station (custom test cell, hydraulic press MSE Supplies PR0342, BioLogic SP 300)"
+Feng2026/P1/M2,electrochemical_measurement,"potentiostat (BioLogic VSP-3e) with three-electrode reactor wells (Ni foil working, Ag/AgCl reference, Pt-wire counter)"
 FiskerBdker2025/P1/M2,electrochemical_measurement,electrochemical test cell (E-cell) with Gamry Reference 600 potentiostat
 FiskerBdker2025/P1/M8,none,PT100 thermocouple and BME280 sensors on Arduino Uno
 Fitzpatrick2016/P1/M4,mass_spectrometry,"online mass spectrometer sampling system (Rheodyne MRA valve, Knauer K120 make-up pump, Advion Expression MS)"

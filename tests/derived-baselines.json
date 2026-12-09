@@ -20,5 +20,16 @@
       "taxonomy.json": "603cac0ce1056c2640c0b921734db1627066a6dbe3e4587a61d44f803e79779c",
       "platforms/*.json": "c9000e02006b546803db5c67931d4dd3ecd46aa3444ca842e78098d1c46cca4b"
     }
+  },
+  "7d71a516a8a0e6910db75a42aca4d7e78e9f7134e751a2799e5746c4c14699ff": {
+    "version": "1.3.0",
+    "files": {
+      "benchmark-items.json": "e849a8410dc8df93f9b8e3af8c21b91f525835a77ec0da56a71e5a1200a98d0a",
+      "benchmark.json": "4da6ee6e4c8384763a23a251f1be0be21006af8ec3ee94cc963afaccdcc13dfa",
+      "index.json": "a4f26d6e20cec6a011d720566f44a6e45c6bb9d832315199b46551cc1b806f28",
+      "release-docs.json": "c5daad98bf420480f032915bf00c358143ae17271527ad50b5921d2516207cb0",
+      "taxonomy.json": "7d1dd358e08d5121422f7f3f0ac81918ff067cc7ecad0b1e6ca74104b227e463",
+      "platforms/*.json": "a395139591cf7f05c125a38c930f17f3691ab4d8f9e1262ef25101afe2b734e2"
+    }
   }
 }
