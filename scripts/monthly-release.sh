@@ -15,6 +15,11 @@
 #
 # Environment (tests and dry runs only; the scheduled task sets none): SDLDB (sdl-db folder), GH (gh command),
 # LIVE_URL (site), SKIP_LIVE=1, and SDL_RELEASE_ZIP passed through to fetch-release in finalize.
+#
+# Pre-commit gate (.git/hooks/pre-commit runs the whole vitest suite): the pin commit of prepare and the wip commit of
+# abort are made with SKIP_MOAI_PRECOMMIT=1. At both points the pin names <v> while the technique tags and the built
+# data of <v> do not exist yet, so the suite cannot pass. The same suite runs in check, in the hook of the e2e commit
+# and in finalize before main moves.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 SDLDB=${SDLDB:-$HOME/research/sdl-db}
@@ -40,7 +45,7 @@ prepare)
   python3 "$SDLDB/update/release.py" explorer-pin release.config.json
   SDL_RELEASE_ZIP="$SDLDB/release/out/sdl-workflows-$v.zip" npm run fetch-release
   git add release.config.json
-  git commit -q -m "feat(release): pin data release $v (Zenodo $(pin_field record_id))" -m "Pinned by the monthly release (docs/deploy.md); sha256 $(pin_field sha256)." -m "$COAUTHOR"
+  SKIP_MOAI_PRECOMMIT=1 git commit -q -m "feat(release): pin data release $v (Zenodo $(pin_field record_id))" -m "Pinned by the monthly release (docs/deploy.md); sha256 $(pin_field sha256)." -m "$COAUTHOR"
   if npm run build-data; then
     say "PREPARE OK: release-$v pins $v; no module needs a technique tag"
   else
@@ -119,7 +124,7 @@ abort)
   b=$(branch)
   if ! clean; then
     git add -A -- release.config.json data-overlay tests/derived-baselines.json
-    git commit -q -m "wip: state of $b when the monthly release stopped" -m "$COAUTHOR" || true
+    SKIP_MOAI_PRECOMMIT=1 git commit -q -m "wip: state of $b when the monthly release stopped" -m "$COAUTHOR" || true
   fi
   git checkout -q main
   say "ABORTED: explorer back on main ($(git rev-parse --short HEAD)); $b kept for inspection"

@@ -127,7 +127,13 @@ release") gives the whole flow. The explorer part is `scripts/monthly-release.sh
 Variables for tests and dry runs only (the task sets none): `SDLDB` (sdl-db folder), `GH` (a stand-in for `gh`),
 `LIVE_URL`, `SKIP_LIVE=1`, and `SDL_RELEASE_ZIP` (passed through to `fetch-release` in `finalize`). A dry run uses a
 clone of this repository with a local bare repository as `origin`, a copy of sdl-db with the Zenodo mock
-(`update/zenodo_mock.py`), `GH` pointing at a stub and `SKIP_LIVE=1`.
+(`update/zenodo_mock.py`), `GH` pointing at a stub and `SKIP_LIVE=1`. A clone has no hooks: copy
+`.git/hooks/pre-commit` into it, so that the script's commits meet the gate they meet here.
+
+The pin commit of `prepare` and the `wip` commit of `abort` are made with `SKIP_MOAI_PRECOMMIT=1`. The pre-commit gate
+runs the whole vitest suite, and at those two points the pin names the new version while its technique tags and built
+data do not exist yet. The suite runs on the finished state in `check`, in the gate of the `e2e` commit and in
+`finalize`.
 
 The MCP npm package in `mcp/` is not part of the monthly release: after the site moves, bump its minor version and
 publish it by hand (npm 2FA).
